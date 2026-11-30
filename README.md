@@ -187,4 +187,4 @@ Tested on Windows 11 and Ubuntu 24.04.
 
 ## License
 
-MIT License, © 2026 ******
+MIT License, © 2026 Tirtha Das Banerjee
