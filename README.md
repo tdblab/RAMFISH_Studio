@@ -17,6 +17,8 @@ Everything runs on your own computer. Your images are never uploaded anywhere.
 
 Read the **RAMFISH_Studio_manual.pdf** for detailed operational guidance. 
 
+Raw datasets are available here: https://doi.org/10.5281/zenodo.22237510
+
 ---
 ##  📽️Video tutorial
 
